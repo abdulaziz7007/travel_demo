@@ -39,8 +39,11 @@ export default function Footer() {
           <div>
             <h4 className="font-body text-sm font-bold uppercase tracking-wider text-cream/50">Aloqa</h4>
             <ul className="mt-4 space-y-2.5 font-body text-sm text-cream/80">
-              <li>+998 71 200 00 00</li>
-              <li>hello@sayyoh.uz</li>
+              <li><a href="tel:+998932135544" className="hover:text-apricot-300">+998 93 213 55 44</a></li>
+              <li>
+                <a href="http://t.me/uzb_codes" target="_blank" rel="noopener noreferrer" className="hover:text-apricot-300">Telegram</a>
+              </li>
+              <li><a href="http://instagram.com/abdulaziz.khatam0v" target="_blank" rel="noopener noreferrer" className="hover:text-apricot-300">Instagram</a></li>
               <li>Toshkent, O'zbekiston</li>
             </ul>
           </div>
