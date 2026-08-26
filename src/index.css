@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-cream text-ink font-body antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-ink;
+  }
+  :focus-visible {
+    outline: 2px solid #1E6F73;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-teal-500 px-7 py-3.5 font-body font-semibold text-cream shadow-card transition-all duration-300 hover:bg-teal-600 hover:shadow-lift hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-teal-500/30 bg-white/60 px-7 py-3.5 font-body font-semibold text-teal-600 backdrop-blur transition-all duration-300 hover:border-teal-500 hover:bg-white active:translate-y-0;
+  }
+  .btn-apricot {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-apricot-500 px-7 py-3.5 font-body font-semibold text-white shadow-card transition-all duration-300 hover:bg-apricot-600 hover:shadow-lift hover:-translate-y-0.5;
+  }
+  .input-field {
+    @apply w-full rounded-2xl border border-ink/10 bg-white px-4 py-3 font-body text-ink placeholder:text-ink/35 outline-none transition-all duration-200 focus:border-teal-500 focus:ring-4 focus:ring-teal-500/10;
+  }
+  .label-field {
+    @apply mb-1.5 block font-body text-sm font-semibold text-ink-soft;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full bg-teal-100 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-teal-600;
+  }
+  .card-soft {
+    @apply rounded-4xl bg-cream-card shadow-soft;
+  }
+}
+
+.dotted-divider {
+  background-image: repeating-linear-gradient(90deg, #C9A15A 0, #C9A15A 8px, transparent 8px, transparent 16px);
+  height: 2px;
+}
+
+.perforation::before,
+.perforation::after {
+  content: "";
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background: #FBF6ED;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.perforation::before { left: -14px; }
+.perforation::after { right: -14px; }
